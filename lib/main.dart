@@ -65,7 +65,7 @@ class MyApp extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Experiencia Laboral:',
+                    'Experiencia Laboralll:',
                     style: TextStyle(
                       fontSize: 20,
                       fontWeight: FontWeight.bold,
