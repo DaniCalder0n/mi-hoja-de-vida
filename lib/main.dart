@@ -31,7 +31,7 @@ class MyApp extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    'Título Profesional',
+                    'Título Profesional de vinllamil',
                     style: TextStyle(
                       fontSize: 18,
                       fontStyle: FontStyle.italic,
@@ -47,15 +47,15 @@ class MyApp extends StatelessWidget {
                 children: [
                   Text(
                     'Dirección: Calle Ejemplo 123',
-                    style: TextStyle(fontSize: 16),
+                    style: TextStyle(fontSize: 19),
                   ),
                   Text(
                     'Teléfono: (123) 456-7890',
-                    style: TextStyle(fontSize: 16),
+                    style: TextStyle(fontSize: 19),
                   ),
                   Text(
                     'Correo: ejemplo@correo.com',
-                    style: TextStyle(fontSize: 16),
+                    style: TextStyle(fontSize: 19),
                   ),
                 ],
               ),
