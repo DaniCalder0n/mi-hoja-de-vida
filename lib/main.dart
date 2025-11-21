@@ -23,7 +23,7 @@ class MyApp extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
-                    'Nombre Apellido',
+                    'chompi buitrago',
                     style: TextStyle(
                       fontSize: 28,
                       fontWeight: FontWeight.bold,
@@ -46,15 +46,15 @@ class MyApp extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Dirección: Calle Ejemplo 123',
+                    'Dirección: Jusmp Street',
                     style: TextStyle(fontSize: 19),
                   ),
                   Text(
-                    'Teléfono: (123) 456-7890',
+                    'Teléfono: 927394785449',
                     style: TextStyle(fontSize: 19),
                   ),
                   Text(
-                    'Correo: ejemplo@correo.com',
+                    'Correo: ejemplazo@correo.com',
                     style: TextStyle(fontSize: 19),
                   ),
                 ],
